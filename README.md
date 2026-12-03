@@ -17,7 +17,7 @@ Points show subgroup percentages, horizontal whiskers show 95% exact binomial (C
 
 ## Repository Contents
 
-- `Foster_HSE531-FinalProject-Script.R` — Full analysis script (CSV import, cleaning, recoding, confidence interval calculation, ggplot2 visualization, saved output)
+- `Foster_HSE531-FinalProject-RScript.R` — Full analysis script (CSV import, cleaning, recoding, confidence interval calculation, ggplot2 visualization, saved output)
 - `Foster_HSE531-FinalProject-Figure.png` — Output figure produced by the script
 
 ## Data Source
